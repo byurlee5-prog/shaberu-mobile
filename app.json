@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "shaberu-mobile",
+    "name": "Shaberu",
     "slug": "shaberu-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -9,9 +9,11 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.byurl.shaberu"
     },
     "android": {
+      "package": "com.byurl.shaberu",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +45,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b59bbeea-65c8-46f9-823d-57430188cc57"
+      }
     }
   }
 }
